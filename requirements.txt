@@ -1,0 +1,17 @@
+# arcpy-batch-clip-agol — Environment Requirements
+#
+# This script runs inside ArcGIS Pro's built-in Python environment.
+# arcpy is bundled with ArcGIS Pro and cannot be installed via pip or conda
+# separately — it is only available through an ArcGIS Pro installation.
+#
+# No additional Python packages are required beyond what ships with ArcGIS Pro.
+#
+# Minimum version: ArcGIS Pro 2.x (Python 3.x)
+# Recommended:     ArcGIS Pro 3.x
+#
+# To open the correct Python environment:
+#   ArcGIS Pro → Project tab → Python → Python Window
+#   or use the ArcGIS Pro Python Command Prompt from the Start menu.
+#
+# Do NOT run this script with a system Python or a conda/venv environment
+# that does not include arcpy.
